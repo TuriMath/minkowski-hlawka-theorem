@@ -12,3 +12,4 @@ import Theorems.MinkowskiHlawka.Lemmas.Primitive
 import Theorems.MinkowskiHlawka.Lemmas.SelCount
 import Theorems.MinkowskiHlawka.Lemmas.SelLimit
 import Theorems.MinkowskiHlawka.Lemmas.Selection
+import Theorems.MinkowskiHlawka.Proof
