@@ -1,1 +1,4 @@
 -- Every file under Theorems/ must be imported here, or `lake build` skips it (the gate checks this).
+import Theorems.MinkowskiHlawka.A
+import Theorems.MinkowskiHlawka.B
+import Theorems.MinkowskiHlawka.Equiv
