@@ -4,3 +4,4 @@ import Theorems.MinkowskiHlawka.B
 import Theorems.MinkowskiHlawka.Equiv
 import Theorems.MinkowskiHlawka.Lemmas.Reduction
 import Theorems.MinkowskiHlawka.Lemmas.Pairing
+import Theorems.MinkowskiHlawka.Lemmas.Primitive
