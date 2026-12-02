@@ -1,0 +1,25 @@
+{
+  "slug": "MinkowskiHlawka",
+  "issue": "TuriMath/minkowski-hlawka-theorem#1",
+  "tier": 3,
+  "source": "Wikipedia, \"Minkowski–Hlawka theorem\"; Hlawka, Math. Z. 49 (1943); Siegel, Ann. of Math. 46 (1945)",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": [
+    "ZLattice.covolume_eq_det_mul_measureReal",
+    "ZLattice.covolume_div_covolume_eq_relIndex",
+    "tendsto_card_div_pow_atTop_volume'",
+    "ZSpan.isAddFundamentalDomain",
+    "ZSpan.fundamentalDomain_ae_parallelepiped",
+    "OrthonormalBasis.volume_parallelepiped",
+    "ArithmeticFunction.moebius_mul_coe_zeta",
+    "ArithmeticFunction.LSeries_zeta_mul_Lseries_moebius",
+    "LSeries_zeta_eq_riemannZeta",
+    "zeta_eq_tsum_one_div_nat_add_one_cpow"
+  ],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Split into lemma issues #3-#7 and #12 (about 2200 lines). Route: average primitive-point counts over the mod-p family t^-1 {x in Z^n : x = c a mod p}; Riemann sums via Mathlib's tendsto_card_div_pow_atTop_volume'; Mobius inversion gives the factor 1/zeta(n); +-v pairing gives a lattice with no short vector for every constant below the bound. Attainment of the exact bound was the hard part: Mathlib has no Mahler compactness, so issue #12 proves the special case needed (Selection n) via multi-point Blichfeldt, bounded generators and a convergent subsequence of bases."
+}
