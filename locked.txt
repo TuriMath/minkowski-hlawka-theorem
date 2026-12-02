@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+0f41074510902af08fd14ce0e29d24470b652f90f48c74ba22c5580406077055  Theorems/MinkowskiHlawka/A.lean
+3d9aafc1970229ea84c03dfb7d9a319f196dcdd81a1bf07a2f5a6e493f6c2699  Theorems/MinkowskiHlawka/B.lean
+80a0248ba8722c37f957da875161ab0b2b6540590d97fa4138bc554186f6772d  Theorems/MinkowskiHlawka/Equiv.lean
