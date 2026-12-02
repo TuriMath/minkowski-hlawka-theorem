@@ -9,3 +9,6 @@ import Theorems.MinkowskiHlawka.Lemmas.Ball
 import Theorems.MinkowskiHlawka.Lemmas.Wiring
 import Theorems.MinkowskiHlawka.Lemmas.Averaging
 import Theorems.MinkowskiHlawka.Lemmas.Primitive
+import Theorems.MinkowskiHlawka.Lemmas.SelCount
+import Theorems.MinkowskiHlawka.Lemmas.SelLimit
+import Theorems.MinkowskiHlawka.Lemmas.Selection
